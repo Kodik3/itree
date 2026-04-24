@@ -1,0 +1,13 @@
+[package]
+name = "itree"
+version = "0.1.0"
+description = "Extended tree CLI with glob ignore, depth control and symlink support"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/Kodik3/itree"
+keywords = ["cli", "tree", "filesystem", "glob"]
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.1", features = ["derive"] }
+globset = "0.4.18"
